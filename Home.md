@@ -1,1 +1,1 @@
-Welcome to the TimTheWordWarBot wiki!
+[User Commands](User-Commands)
