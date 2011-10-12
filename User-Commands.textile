@@ -1,0 +1,12 @@
+h1. Wordwar Related
+
+* !startwar &lt;duration&gt; [&lt;start delay&gt; [&lt;war name&gt;]]
+** Starts a war with the given duration, after start delay.
+** Duration and Start Delay are in minutes
+** War Name is what to call the war. Defaults to <YourName>'s War
+* !endwar &lt;war name&gt;
+** Only the creator of a war or a bot admin can end a war early
+* !listwars 
+** Lists running wars in this channel
+* !listall
+** Lists all wars running on this instance of Timmy
