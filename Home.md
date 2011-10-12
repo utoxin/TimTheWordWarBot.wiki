@@ -1,1 +1,1 @@
-[User Commands](User-Commands)
+[User Commands](wiki/User-Commands)
