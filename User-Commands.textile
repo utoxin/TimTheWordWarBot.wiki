@@ -1,4 +1,5 @@
-h1. Wordwar Related
+h1. User Commands
+h2. Wordwar Related
 
 * !startwar &lt;duration&gt; [&lt;start delay&gt; [&lt;war name&gt;]]
 ** Starts a war with the given duration, after start delay.
@@ -11,7 +12,7 @@ h1. Wordwar Related
 * !listall
 ** Lists all wars running on this instance of Timmy
 
-h1. Amusement
+h2. Amusement
 
 * !sing
 * !eightball [&lt;question&gt;]
