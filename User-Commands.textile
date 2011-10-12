@@ -18,8 +18,8 @@ h1. Amusement
 * !woot
 * !coffee
 * !drink &lt;drink&gt;
-* !getfor &lt;user&gt; &ltdrink&gt;
-* !drinkfor &lt;user&gt; &ltdrink&gt;
+* !getfor &lt;user&gt; &lt;drink&gt;
+* !drinkfor &lt;user&gt; &lt;drink&gt;
 * !fridge [&lt;user&gt;]
 * !dance
 * !lick [&lt;user&gt;]
