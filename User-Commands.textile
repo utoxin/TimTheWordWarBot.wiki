@@ -3,10 +3,27 @@ h1. Wordwar Related
 * !startwar &lt;duration&gt; [&lt;start delay&gt; [&lt;war name&gt;]]
 ** Starts a war with the given duration, after start delay.
 ** Duration and Start Delay are in minutes
-** War Name is what to call the war. Defaults to <YourName>'s War
+** War Name is what to call the war. Defaults to &lt;YourName&gt;'s War
 * !endwar &lt;war name&gt;
 ** Only the creator of a war or a bot admin can end a war early
 * !listwars 
 ** Lists running wars in this channel
 * !listall
 ** Lists all wars running on this instance of Timmy
+
+h1. Amusement
+
+* !sing
+* !eightball [&lt;question&gt;]
+* !woot
+* !coffee
+* !drink &lt;drink&gt;
+* !getfor &lt;user&gt; &ltdrink&gt;
+* !drinkfor &lt;user&gt; &ltdrink&gt;
+* !fridge [&lt;user&gt;]
+* !dance
+* !lick [&lt;user&gt;]
+* !commandment [&lt;number&gt;]
+* !defenestrate [&lt;user&gt;]
+* !summon [&lt;what to summon&gt;]
+* !foof [&lt;user&gt;]
