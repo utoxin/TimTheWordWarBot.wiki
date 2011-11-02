@@ -1,6 +1,6 @@
 h1. Admin Commands
 
-* !shutdown
-* !setadultflag <#channel> <0/1>
-* !reload
-* !reset
+* $shutdown
+* $setadultflag <#channel> <0/1>
+* $reload
+* $reset
