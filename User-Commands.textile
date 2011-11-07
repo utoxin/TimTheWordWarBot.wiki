@@ -18,10 +18,8 @@ h2. Amusement
 * !sing
 * !eightball [&lt;question&gt;]
 * !woot
-* !coffee
-* !drink &lt;drink&gt;
-* !getfor &lt;user&gt; &lt;drink&gt;
-* !drinkfor &lt;user&gt; &lt;drink&gt;
+* !get [&lt;item&gt;]
+* !getfor &lt;user&gt; [&lt;item&gt;]
 * !fridge [&lt;user&gt;]
 * !dance
 * !lick [&lt;user&gt;]
