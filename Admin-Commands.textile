@@ -1,6 +1,20 @@
 h1. Admin Commands
 
-* $shutdown
-* $setadultflag <#channel> <0/1>
-* $reload
-* $reset
+h2. Chat / Channel Commands
+* $setadultflag <#channel> <0/1> - clears/sets adult flag on channel
+* $setmuzzleflag <#channel> <0/1> - clears/sets muzzle flag on channel
+* $ignore <username> - Places user on the bot's ignore list
+* $unignore <username> - Removes user from bot's ignore list
+* $listignores - Prints the list of ignored users
+
+h2. !get Related Commands
+* $listitems [ <page #> ] - lists all currently approved !get / !getfor items
+* $listpending [ <page #> ] - lists all unapproved !get / !getfor items
+* $approveitem <item # from $listpending> - removes item from pending list and marks as approved for !get / !getfor
+* $disapproveitem <item # from $listitems> - removes item from approved list and marks as pending for !get / !getfor
+* $deleteitem <item # from $listpending> - permanently removes an item from the pending list for !get / !getfor
+
+h2. Process Related Commands
+* $shutdown - Forces bot to exit
+* $reload - Reloads data from MySQL (also $refreshdb)
+* $reset - Resets internal timer for wars, and reloads data from MySQL
