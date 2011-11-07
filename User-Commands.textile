@@ -29,3 +29,5 @@ h2. Amusement
 * !defenestrate [&lt;user&gt;]
 * !summon [&lt;what to summon&gt;]
 * !foof [&lt;user&gt;]
+* !chainlast
+* !chainnew &lt;new piece of story&gt;
