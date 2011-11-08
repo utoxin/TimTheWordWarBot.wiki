@@ -13,6 +13,13 @@ h2. Wordwar Related
 * !listall
 ** Lists all wars running on this instance of Timmy
 
+h2. Chain Story Commands
+
+* !chainhelp
+* !chaininfo
+* !chainlast
+* !chainnew &lt;new piece of story&gt;
+
 h2. Amusement
 
 * !sing
@@ -27,5 +34,3 @@ h2. Amusement
 * !defenestrate [&lt;user&gt;]
 * !summon [&lt;what to summon&gt;]
 * !foof [&lt;user&gt;]
-* !chainlast
-* !chainnew &lt;new piece of story&gt;
