@@ -34,3 +34,8 @@ h2. Amusement
 * !defenestrate [&lt;user&gt;]
 * !summon [&lt;what to summon&gt;]
 * !foof [&lt;user&gt;]
+
+h2. Miscellaneous Commands
+
+* !eggtimer &lt;minutes&gt;
+* !d&lt;#&gt; (Example: !d20)
