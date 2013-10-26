@@ -1,8 +1,15 @@
 h1. Admin Commands
 
 h2. Chat / Channel Commands
-* $setadultflag <#channel> <0/1> - clears/sets adult flag on channel
+* $chatterlevel <#channel> <-1-4> - Set the chatter level for Timmy
 * $setmuzzleflag <#channel> <0/1> - clears/sets muzzle flag on channel
+* $automuzzlewars <#channel> <0/1> - Whether to auto-muzzle during wars
+* $chatterflag list <#channel> - List current chatter flags for channel
+* $chatterflag set <#channel> <type> <0/1> - Set a chatter flag for channel
+* $commandflag list <#channel> - List command flags for channel
+* $commandflag set <#channel> <command> <0/1> - Set a command flag for channel
+* $twitterrelay list <#channel> - List twitter relays for channel
+* $twitterrelay <add/remove> <#channel> <account> - Add or remove an account from channel twitter relay
 * $ignore <username> - Places user on the bot's ignore list
 * $unignore <username> - Removes user from bot's ignore list
 * $listignores - Prints the list of ignored users
@@ -16,5 +23,4 @@ h2. !get Related Commands
 
 h2. Process Related Commands
 * $shutdown - Forces bot to exit
-* $reload - Reloads data from MySQL (also $refreshdb)
-* $reset - Resets internal timer for wars, and reloads data from MySQL
+* $reload - Reloads data from MySQL
