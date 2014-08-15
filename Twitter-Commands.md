@@ -9,4 +9,4 @@ These commands are available when interacting with Timmy on Twitter.
 
 ## Amusement
 
-* !fridge [&lt;user&gt;]
+* !fridge [@user]
