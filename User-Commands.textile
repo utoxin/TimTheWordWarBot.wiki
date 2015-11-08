@@ -6,6 +6,12 @@ h2. Wordwar Related
 ** Starts a war with the given duration, after start delay.
 ** Duration and Start Delay are in minutes
 ** War Name is what to call the war. Defaults to &lt;YourName&gt;'s War
+* !chainwar &lt;duration&gt; &lt;war count&gt; [&lt;war name&gt;]
+** All times are in minutes
+** Optional Advanced Parameters
+*** random:0 - Disables random timing variation
+*** break:&lt;number&gt; - Set breaks to specific time instead of half of war duration
+*** start:&lt;number&gt; - Set start delay to something other than 1
 * !endwar &lt;war name&gt;
 ** Only the creator of a war or a bot admin can end a war early
 * !listwars 
@@ -39,3 +45,4 @@ h2. Miscellaneous Commands
 
 * !eggtimer &lt;minutes&gt;
 * !d&lt;#&gt; (Example: !d20)
+* !pickone comma, separated, list
