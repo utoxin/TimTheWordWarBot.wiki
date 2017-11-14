@@ -2,47 +2,59 @@ h1. User Commands
 
 h2. Wordwar Related
 
-* !startwar &lt;duration&gt; [&lt;start delay&gt; [&lt;war name&gt;]]
+* @!startwar <duration> [<start delay> [<war name>]]@
 ** Starts a war with the given duration, after start delay.
 ** Duration and Start Delay are in minutes
-** War Name is what to call the war. Defaults to &lt;YourName&gt;'s War
-* !chainwar &lt;duration&gt; &lt;war count&gt; [&lt;war name&gt;]
+** War Name is what to call the war. Defaults to YourName's War
+* @!chainwar <duration> <war count> [<war name>]@
 ** All times are in minutes
 ** Optional Advanced Parameters
-*** random:0 - Disables random timing variation
-*** break:&lt;number&gt; - Set breaks to specific time instead of half of war duration
-*** start:&lt;number&gt; - Set start delay to something other than 1
-* !endwar &lt;war name&gt;
+*** @random:0@ - Disables random timing variation
+*** @break:<number>@ - Set breaks to specific time instead of half of war duration
+*** @start:<number>@ - Set start delay to something other than 1
+* @!endwar <war name>@
 ** Only the creator of a war or a bot admin can end a war early
-* !listwars 
+* @!listwars@
 ** Lists running wars in this channel
-* !listall
+* @!listall@
 ** Lists all wars running on this instance of Timmy
+* @!joinwar <war id>@
+** Sets you to be notified when the specified war starts and ends.
+* @!leavewar <war id>@
+** Removes you from the notification list for the war.
 
 h2. Chain Story Commands
 
-* !chainhelp
-* !chaininfo
-* !chainlast
-* !chainnew &lt;new piece of story&gt;
+* @!chainhelp@
+* @!chaininfo@
+* @!chainlast@
+* @!chainnew <new piece of story>@
 
 h2. Amusement
 
-* !sing
-* !eightball [&lt;question&gt;]
-* !woot
-* !get [&lt;item&gt;]
-* !getfor &lt;user&gt; [&lt;item&gt;]
-* !fridge [&lt;user&gt;]
-* !dance
-* !lick [&lt;user&gt;]
-* !commandment [&lt;number&gt;]
-* !defenestrate [&lt;user&gt;]
-* !summon [&lt;what to summon&gt;]
-* !foof [&lt;user&gt;]
+* @!sing@
+* @!eightball [<question>]@
+* @!woot@
+* @!get [<item>]@
+* @!getfor <user> [<item>]@
+* @!fridge [<user>]@
+* @!dance@
+* @!lick [<user>]@
+* @!commandment [<number>]@
+* @!defenestrate [<user>]@
+* @!summon [<what to summon>]@
+* @!foof [<user>]@
+
+h2. Interaction Controls
+
+This command lets you dictate how Timmy will interact with you. If you don't like hugs, he won't hug you. If you don't like fridges, he will (regretfully) not throw fridges at you. Etc.
+* @!interactionflag@ - Show the usage for the command, and the list of flags.
+* @!interactionflag list@ - Sends your current settings. 
+* @!interactionflag set <flag> <0/1>@ - Set whether you want to receive that behavior or not. 0 means you don't want it. 1 means you're okay with it.
 
 h2. Miscellaneous Commands
 
-* !eggtimer &lt;minutes&gt;
-* !d&lt;#&gt; (Example: !d20)
-* !pickone comma, separated, list
+* @!eggtimer <minutes>@
+* @!d<#>@ (Example: !d20)
+* @!roll <dice string>@ (Example: !roll 3d4 + 6)
+* @!pickone comma, separated, list@
