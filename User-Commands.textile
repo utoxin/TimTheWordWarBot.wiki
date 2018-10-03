@@ -2,26 +2,27 @@ h1. User Commands
 
 h2. Wordwar Related
 
-* @!startwar <duration> [<start delay> [<war name>]]@
+* @!war start <duration> [<options>] [<war name>]@
 ** Starts a war with the given duration, after start delay.
 ** Duration and Start Delay are in minutes
 ** War Name is what to call the war. Defaults to YourName's War
-* @!chainwar <duration> <war count> [<war name>]@
-** All times are in minutes
 ** Optional Advanced Parameters
-*** @random:0@ - Disables random timing variation
-*** @break:<number>@ - Set breaks to specific time instead of half of war duration
 *** @start:<number>@ - Set start delay to something other than 1
-* @!endwar <war name>@
+*** @chain:<number>@ - How many times should this war repeat?
+*** @break:<number>@ - Set chain war breaks to specific time instead of half of war duration
+*** @random:1@ - Enables random timing variation for chain wars
+* @!war cancel <war name or id>@
 ** Only the creator of a war or a bot admin can end a war early
-* @!listwars@
+* @!war list@
 ** Lists running wars in this channel
-* @!listall@
+* @!war list all@
 ** Lists all wars running on this instance of Timmy
-* @!joinwar <war id>@
+* @!war join <war id>@
 ** Sets you to be notified when the specified war starts and ends.
-* @!leavewar <war id>@
+* @!war leave <war id>@
 ** Removes you from the notification list for the war.
+* @!war report <war id> <wordwount>
+** Records your wordcount for that war. Requires that you have an adopted raptor, and be signed in with nickserv.
 
 h2. Chain Story Commands
 
