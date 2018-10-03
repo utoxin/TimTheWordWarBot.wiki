@@ -24,6 +24,13 @@ h2. Wordwar Related
 * @!war report <war id> <wordwount>@
 ** Records your wordcount for that war. Requires that you have an adopted raptor, and be signed in with nickserv.
 
+Examples:
+@!war start 15 Sprint Time!@ - Creates a 15 minute wordwar named 'Sprint Time!', that will start in 1 minute (the default start delay.)
+
+@!war start 15 start:5 My War@ - Creates a 15 minute wordwar named 'My War' that starts in 5 minutes.
+
+@!war start 15 chain:4 break:10 Chain War@ - Creates a series of four 15 minute wars, with 10 minute breaks between them. 
+
 h2. Chain Story Commands
 
 * @!chainhelp@
