@@ -21,7 +21,7 @@ h2. Wordwar Related
 ** Sets you to be notified when the specified war starts and ends.
 * @!war leave <war id>@
 ** Removes you from the notification list for the war.
-* @!war report <war id> <wordwount>
+* @!war report <war id> <wordwount>@
 ** Records your wordcount for that war. Requires that you have an adopted raptor, and be signed in with nickserv.
 
 h2. Chain Story Commands
