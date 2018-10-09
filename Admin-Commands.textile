@@ -1,26 +1,30 @@
 h1. Admin Commands
 
+A few notes about the way I document commands:
+* Text in angle brackets ( @<>@ ) is something that should be replaced, with an explanation of what it is between the brackets. For example, @<duration>@ would be replaced with a number like @15@. Not @<15>@.
+* If there are square brackets ( @[]@ ) around an argument, that means it is optional and can be left off completely.
+
 h2. Chat / Channel Commands
-* $chatterlevel <#channel> <-1-4> - Set the chatter level for Timmy
-* $setmuzzleflag <#channel> <0/1> - clears/sets muzzle flag on channel
-* $automuzzlewars <#channel> <0/1> - Whether to auto-muzzle during wars
-* $chatterflag list <#channel> - List current chatter flags for channel
-* $chatterflag set <#channel> <type> <0/1> - Set a chatter flag for channel
-* $commandflag list <#channel> - List command flags for channel
-* $commandflag set <#channel> <command> <0/1> - Set a command flag for channel
-* $twitterrelay list <#channel> - List twitter relays for channel
-* $twitterrelay <add/remove> <#channel> <account> - Add or remove an account from channel twitter relay
-* $ignore <username> - Places user on the bot's ignore list
-* $unignore <username> - Removes user from bot's ignore list
-* $listignores - Prints the list of ignored users
+* @$chatterlevel <#channel> <-1-4>@ - Set the chatter level for Timmy
+* @$setmuzzleflag <#channel> <0/1>@ - clears/sets muzzle flag on channel
+* @$automuzzlewars <#channel> <0/1>@ - Whether to auto-muzzle during wars
+* @$chatterflag list <#channel>@ - List current chatter flags for channel
+* @$chatterflag set <#channel> <type> <0/1>@ - Set a chatter flag for channel
+* @$commandflag list <#channel>@ - List command flags for channel
+* @$commandflag set <#channel> <command> <0/1>@ - Set a command flag for channel
+* @$twitterrelay list <#channel>@ - List twitter relays for channel
+* @$twitterrelay <add/remove> <#channel> <account>@ - Add or remove an account from channel twitter relay
+* @$ignore <username>@ - Places user on the bot's ignore list
+* @$unignore <username>@ - Removes user from bot's ignore list
+* @$listignores@ - Prints the list of ignored users
 
 h2. !get Related Commands
-* $listitems [ <page #> ] - lists all currently approved !get / !getfor items
-* $listpending [ <page #> ] - lists all unapproved !get / !getfor items
-* $approveitem <item # from $listpending> - removes item from pending list and marks as approved for !get / !getfor
-* $disapproveitem <item # from $listitems> - removes item from approved list and marks as pending for !get / !getfor
-* $deleteitem <item # from $listpending> - permanently removes an item from the pending list for !get / !getfor
+* @$listitems [<page #>]@ - lists all currently approved !get / !getfor items
+* @$listpending [<page #>]@ - lists all unapproved !get / !getfor items
+* @$approveitem <item # from $listpending>@ - removes item from pending list and marks as approved for !get / !getfor
+* @$disapproveitem <item # from $listitems>@ - removes item from approved list and marks as pending for !get / !getfor
+* @$deleteitem <item # from $listpending>@ - permanently removes an item from the pending list for !get / !getfor
 
 h2. Process Related Commands
-* $shutdown - Forces bot to exit
-* $reload - Reloads data from MySQL
+* @$shutdown@ - Forces bot to exit
+* @$reload@ - Reloads data from MySQL
