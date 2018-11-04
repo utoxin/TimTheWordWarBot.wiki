@@ -77,4 +77,5 @@ h2. Miscellaneous Commands
 * @!d<#>@ (Example: !d20)
 * @!roll <dice string>@ (Example: !roll 3d4 + 6)
 * @!pickone comma, separated, list@
-* @!boxodoom <difficulty> <duration> - Calculates word targets for a given length of time typing. Difficulty is extraeasy/easy/average/hard/extreme/insane/impossible/tadiera, duration in minutes.@
+* @!boxodoom <difficulty> <duration>@ - Calculates word targets for a given length of time typing. Difficulty is extraeasy/easy/average/hard/extreme/insane/impossible/tadiera, duration in minutes.
+* @!raptorstats@ — gives channel stats for velociraptor population.
