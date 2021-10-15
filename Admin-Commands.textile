@@ -5,18 +5,20 @@ A few notes about the way I document commands:
 * If there are square brackets ( @[]@ ) around an argument, that means it is optional and can be left off completely.
 
 h2. Chat / Channel Commands
-* @$chatterlevel <#channel> <-1-4>@ - Set the chatter level for Timmy
-* @$setmuzzleflag <#channel> <0/1>@ - clears/sets muzzle flag on channel
-* @$automuzzlewars <#channel> <0/1>@ - Whether to auto-muzzle during wars
-* @$chatterflag list <#channel>@ - List current chatter flags for channel
-* @$chatterflag set <#channel> <type> <0/1>@ - Set a chatter flag for channel
-* @$commandflag list <#channel>@ - List command flags for channel
-* @$commandflag set <#channel> <command> <0/1>@ - Set a command flag for channel
-* @$twitterrelay list <#channel>@ - List twitter relays for channel
-* @$twitterrelay <add/remove> <#channel> <account>@ - Add or remove an account from channel twitter relay
+* @$automuzzlewars [<#channel>] <0/1>@ - Whether to auto-muzzle during wars
+* @$chatterlevel [<#channel>] list@ - See the current chatter levels in the current/specified channel.
+* @$chatterlevel [<#channel>] set <%/Msg> <Name Multiplier> <%/Min>@ - Set the chatter levels in the current/specified channel.
+* @$chatterflag [<#channel>] list@ - List current chatter flags for channel
+* @$chatterflag [<#channel>] set <type> <0/1>@ - Set a chatter flag for channel
+* @$commandflag [<#channel>] list@ - List command flags for channel
+* @$commandflag [<#channel>] set <command> <0/1>@ - Set a command flag for channel
+* @$muzzle [<#channel>] <minutes>@ - Turns on muzzle temporarily. -1 minutes is indefinite.
+* NYI @$twitterrelay list <#channel>@ - List twitter relays for channel 
+* NYI @$twitterrelay <add/remove> <#channel> <account>@ - Add or remove an account from channel twitter relay
 * @$ignore <username>@ - Places user on the bot's ignore list
 * @$unignore <username>@ - Removes user from bot's ignore list
 * @$listignores@ - Prints the list of ignored users
+* @$timezone [<#channel>] <timezone> - Update channel's timezone.
 
 h2. !get Related Commands
 * @$listitems [<page #>]@ - lists all currently approved !get / !getfor items
