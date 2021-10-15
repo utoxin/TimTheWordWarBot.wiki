@@ -20,13 +20,6 @@ h2. Chat / Channel Commands
 * @$listignores@ - Prints the list of ignored users
 * @$timezone [<#channel>] <timezone> - Update channel's timezone.
 
-h2. !get Related Commands
-* @$listitems [<page #>]@ - lists all currently approved !get / !getfor items
-* @$listpending [<page #>]@ - lists all unapproved !get / !getfor items
-* @$approveitem <item # from $listpending>@ - removes item from pending list and marks as approved for !get / !getfor
-* @$disapproveitem <item # from $listitems>@ - removes item from approved list and marks as pending for !get / !getfor
-* @$deleteitem <item # from $listpending>@ - permanently removes an item from the pending list for !get / !getfor
-
-h2. Process Related Commands
+h2. Process Related Commands (Super-Admin Only)
 * @$shutdown@ - Forces bot to exit
 * @$reload@ - Reloads data from MySQL
